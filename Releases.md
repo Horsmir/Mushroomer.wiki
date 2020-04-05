@@ -9,7 +9,7 @@
 [mushroomer_demo_web](https://drive.google.com/open?id=1yISk7BetjaFP19yVjq3SwR0aosY4EyLo)
 ### MacOS
 [mushroomer_demo_mac](https://drive.google.com/open?id=1bVTIiV88IlmRg-Nq2eitrY3cIdoIp0LQ)
-## Beta version
+## Beta version 0.1.1
 ### Linux
 [mushroomer-0.1.1-beta_linux_64](https://drive.google.com/open?id=1-RkhHhSDiyAzsaGfo0smaGyGpRpwoHMF)
 ### Window
